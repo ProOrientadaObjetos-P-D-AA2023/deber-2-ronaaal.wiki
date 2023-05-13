@@ -29,6 +29,8 @@ CLASS PERSONA:
 
 En Python, los métodos que se definen en una clase y se utilizan para llevar a cabo operaciones en objetos que se crearon a partir de esta clase. Los métodos se definen de la misma manera que las funciones, pero siempre tienen el primer parámetro el objeto al que se aplica el método, que normalmente se conoce como "self" (self o cls no son palabras reservadas, pero se proponen para mantener el estándar en la programación de objetos en Python) por defecto.
 
+### Ejemplo:
+
 CLASS CUENTABANCARIA:
 
          DEF __INIT__(SELF, SALDO):
