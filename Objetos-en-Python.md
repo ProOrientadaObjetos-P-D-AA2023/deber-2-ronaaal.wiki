@@ -9,24 +9,26 @@ Los objetos tienen estado y comportamiento. Los valores que tengan los atributos
 En python, el código sería más o menos de esta forma:
 
 class Bicicleta:
-
- * def __init__(self, marca, modelo, anio, kilometraje):
+```
+   def __init__(self, marca, modelo, anio, kilometraje):
 
       - self.marca = marca
       - self.modelo = modelo
       - self.anio = anio
       - self.kilometraje = kilometraje
 
- * mi_bicicleta = Bicicleta("Trek", "Fuel EX 5", 2020, 1450.5)
+   mi_bicicleta = Bicicleta("Trek", "Fuel EX 5", 2020, 1450.5)
 
-      `'mi_bicicleta' se respresenta como una variable.`
+      // 'mi_bicicleta' se respresenta como una variable.
 
-  //  Invocar el método cambiar_color para cambiar el color de la bicicleta
+      // Invocar el método cambiar_color para cambiar el color de la bicicleta
 
- * mi_bicicleta.cambiar_color("Azul")
+   mi_bicicleta.cambiar_color("Azul")
 
-  //  Presentar la bicicleta usando el método `__str__`
- * print(mi_bicicleta)
+      // Presentar la bicicleta usando el método `__str__`
+
+   print(mi_bicicleta)
+```
 
 Un objeto representa una instancia única de alguna entidad a través de los valores de sus atributos y puede interactuar con otros objetos o consigo mismo a través de sus métodos.
 
