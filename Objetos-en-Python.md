@@ -21,6 +21,13 @@ class Bicicleta:
 
       `'mi_bicicleta' se respresenta como una variable.`
 
+  //  Invocar el método cambiar_color para cambiar el color de la bicicleta
+
+ * mi_bicicleta.cambiar_color("Azul")
+
+  //  Presentar la bicicleta usando el método `__str__`
+ * print(mi_bicicleta)
+
 Un objeto representa una instancia única de alguna entidad a través de los valores de sus atributos y puede interactuar con otros objetos o consigo mismo a través de sus métodos.
 
 
