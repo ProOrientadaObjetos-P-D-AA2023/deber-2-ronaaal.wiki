@@ -41,3 +41,15 @@ CLASS CUENTABANCARIA:
 
     SELF.SALDO += CANTIDADDINERO
 
+En Programación Orientada a Objetos, los objetos tienen propiedades y comportamiento. Las propiedades del objeto se definen mediante los atributos y el comportamiento se define mediante métodos. Los métodos son el fragmento de código reutilizable que se puede invocar / llamar en cualquier punto del programa. En Python, hay varios tipos de estos métodos que son cruciales para convertirse en un programador eficiente y, en consecuencia, son útiles para un profesional de la ciencia de datos.
+
+## Tipos de métodos en Python
+
+* Método de instancia
+* Método de clase
+* Método estático
+
+> Londoño, P. (2023, abril 26). Qué son las clases en Python, para qué sirven y cómo funcionan. Hubspot.es. https://blog.hubspot.es/website/clases-python
+> Métodos en Python: un concepto clave de la programación orientada a objetos. (2022, julio 30). Datapeaker; datapeaker.com. https://datapeaker.com/big-data/metodos-en-python-un-concepto-clave-de-la-programacion-orientada-a-objetos/
+
+
