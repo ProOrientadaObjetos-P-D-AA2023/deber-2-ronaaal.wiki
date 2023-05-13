@@ -24,8 +24,8 @@ class Bicicleta:
 Un objeto representa una instancia única de alguna entidad a través de los valores de sus atributos y puede interactuar con otros objetos o consigo mismo a través de sus métodos.
 
 
-> Qué es un objeto. (s/f). Uniwebsidad.com. Recuperado el 13 de mayo de 2023, de https://uniwebsidad.com/libros/algoritmos-python/capitulo-14/que-es-un-objeto
-> Objetos y Clases. (s/f). Aprende Python. Recuperado el 13 de mayo de 2023, de https://aprendepython.es/core/modularity/oop/
+> - Qué es un objeto. (s/f). Uniwebsidad.com. Recuperado el 13 de mayo de 2023, de https://uniwebsidad.com/libros/algoritmos-python/capitulo-14/que-es-un-objeto
+> - Objetos y Clases. (s/f). Aprende Python. Recuperado el 13 de mayo de 2023, de https://aprendepython.es/core/modularity/oop/
 
 
 
